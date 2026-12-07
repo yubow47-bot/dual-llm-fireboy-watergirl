@@ -1,4 +1,4 @@
-# Fireboy & Watergirl · 双大模型实时合作引擎
+# Fireboy & Watergirl · 双大模型合作
 
 让两个大语言模型（如 Claude、DeepSeek 等）各自扮演火娃与水娃，**实时看懂符号化地图、互相语音对话、在脑内推演配合并真实按键通关《森林冰火人》（Fireboy & Watergirl）**的开源技术工程。
 
