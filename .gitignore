@@ -1,0 +1,36 @@
+# API Key / 密钥（永远不进仓库）
+openrouter.txt
+deepseek api.txt
+*.key
+.env
+
+# 实跑记录与日志
+实战记录/
+runs/
+real_*.txt
+replay_*.html
+run_log.txt
+check_log.txt
+chat_log.jsonl
+
+# 素材目录
+素材库/
+video_assets/
+
+# 视频制作、剪辑与视频攻略
+视频制作/
+video/
+文档/
+CLAUDE.md
+play_local.py
+本地试玩.bat
+工具/video_digest.py
+工具/level_gallery.py
+关卡/关卡图录/
+
+# Python 缓存
+__pycache__/
+.pytest_cache/
+
+# 工作树
+.worktrees/

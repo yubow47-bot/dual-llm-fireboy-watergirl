@@ -1,0 +1,60 @@
+{
+ "_note": "原版第 1 关（教学关）墙上的提示字，有人走近才显示。原文见源码 Forest Temple/texts/741–764（英文），中文按 4399 中文版截图。前 4 句位置从截图量；后 3 句截图里没有，位置是估的。按键说明和“绿宝石是暂停键”没收。",
+ "texts": [
+  {
+   "text": "小心！绿泥会把他们俩都杀死！",
+   "col": 24.5,
+   "row": 19,
+   "near_cols": 9,
+   "near_rows": 5
+  },
+  {
+   "text": "千万别混淆“冰”与“火”喔！",
+   "col": 24.5,
+   "row": 25,
+   "near_cols": 9,
+   "near_rows": 4
+  },
+  {
+   "text": "必须要有1个人留下来按住按钮。",
+   "col": 16,
+   "row": 13,
+   "near_cols": 9,
+   "near_rows": 4
+  },
+  {
+   "text": "如果您不扳动机关，就无法闯关成功喔！",
+   "col": 10,
+   "row": 17.5,
+   "near_cols": 9,
+   "near_rows": 4
+  },
+  {
+   "text": "你可以推动物件喔！",
+   "col": 20,
+   "row": 7,
+   "near_cols": 7,
+   "near_rows": 3,
+   "_pos": "估计",
+   "_en": "You can interact with objects"
+  },
+  {
+   "text": "别忘了捡书和饭团喔！",
+   "col": 10,
+   "row": 3,
+   "near_cols": 8,
+   "near_rows": 3,
+   "_pos": "估计",
+   "_en": "Don't forget to grab some diamonds"
+  },
+  {
+   "text": "站在门前就能把门打开喔！",
+   "col": 33.5,
+   "row": 3,
+   "near_cols": 7,
+   "near_rows": 3,
+   "_pos": "估计",
+   "_en": "open the doors by standing in front of them"
+  }
+ ]
+}
